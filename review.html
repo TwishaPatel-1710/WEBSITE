@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review</title>
+  <style>
+    body {
+
+      background-image: url(back.png);
+      text-align: center;
+      justify-content: center;
+
+      font-size: large;
+
+
+    }
+
+    button {
+      background-color: blue;
+      color: aliceblue
+    }
+
+    header {
+      background-color: aqua;
+    }
+
+    .review-form {
+      border: 0px solid #333;
+      padding: 30px;
+      width: 300px;
+      border-radius: 10px;
+      text-align: left;
+      margin-left: auto;
+      margin-right: auto;
+      margin-top: 20px;
+      margin-bottom: auto;
+      padding-top: 3px;
+      float: center;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    form {
+      border: solid black;
+      border-radius: 5px;
+      width: 300px;
+      box-shadow: 0 0 2px black;
+      margin-top: auto;
+      margin-bottom: auto;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 30px;
+      background-color: white;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div style="text-align: left;">
+      <img src="logo.png" alt="Logo" width="100">
+    </div>
+
+    <nav>
+      <div style="text-align:right;font-size:20px">
+        <a href="homepage.html">Home</a>
+        &nbsp;&nbsp;
+        <a href="Login.html">Login</a>
+        &nbsp;&nbsp;
+        <a href="List.html">View List</a>
+        &nbsp;&nbsp;
+        <a href="cart.html">Cart</a>
+        &nbsp;&nbsp;
+        <a href="review.html">Review</a>
+        &nbsp;&nbsp;
+        <a href="contactus.html">Contact Us</a>
+      </div>
+    </nav>
+
+  </header>
+
+
+  <body>
+
+
+
+    <h2 style="text-align: center;">Write a Review</h2>
+    <div class="review-form">
+      <form>
+        <label>Name : </label> <br>
+        <input type="text" placeholder="Enter your Name">
+        <br><br>
+        <label> Email id :</label> <br>
+        <input type type="text" placeholder="Enter your Email">
+        <br>
+        <br>
+        <label>Rating :</label> <br>
+        <select>
+          <option value="">Select rating</option>
+          <option>1 star</option>
+          <option>2 star</option>
+          <option>3 star</option>
+          <option>4 star</option>
+          <option>5 star</option>
+        </select>
+        <br>
+        <br>
+        <label>Your Review :</label> <br>
+        <textarea rows="4" placeholder="Write your review here..."></textarea>
+
+        <br>
+        <br>
+        <script>
+          function showMessage() {
+            alert("Your review has been recorded. Thank You for Rate Us!");
+          }
+        </script>
+        <button type="submit">Submit Review</button>
+      </form>
+    </div>
+
+  </body>
+
+</html>
+</body>
+
+</html>

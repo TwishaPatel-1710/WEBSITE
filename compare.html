@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compare</title>
+
+  <style>
+    body {
+      background-image: url(back.png);
+      font-family: 'Times New Roman', Times, serif;
+    }
+
+    header {
+      background-color: aqua;
+    }
+
+    button {
+      background-color: blue;
+      font-size: 20px;
+      border-radius: 5px;
+
+      color: aliceblue;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    .compare {
+      border: solid black;
+      border-radius: 5px;
+      width: 600px;
+      box-shadow: 0 0 2px black;
+      margin-top: auto;
+      margin-bottom: auto;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 30px;
+      background-color: white;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div style="text-align: left;">
+      <img src="logo.png" alt="Logo" width="100">
+    </div>
+
+    <nav>
+      <div style="text-align:right;font-size:20px">
+        <a href="homepage.html">Home</a>
+        &nbsp;&nbsp;
+        <a href="Login.html">Login</a>
+        &nbsp;&nbsp;
+        <a href="List.html">View List</a>
+        &nbsp;&nbsp;
+        <a href="cart.html">Cart</a>
+        &nbsp;&nbsp;
+        <a href="review.html">Review</a>
+        &nbsp;&nbsp;
+        <a href="contactus.html">Contact Us</a>
+      </div>
+    </nav>
+  </header>
+  <div class="compare" style="margin-top:50px;font-size:20px;text-align:center">
+    <label for="category">Select Category:</label>
+    <select id="category">
+      <option value=""> Choose Category </option>
+      <option value="mobile">Mobile</option>
+      <option value="laptop">Laptop</option>
+      <option value="accessories">Accessories</option>
+    </select>
+
+
+
+    <br><br>
+
+    <label for="item">Select Item:</label>
+    <select id="item">
+      <option value=""> Choose Item </option>
+      <option value="samsung">Samsung Galaxy</option>
+      <option value="iphone">iPhone 14</option>
+      <option value="oneplus">OnePlus Nord</option>
+    </select>
+
+    vs
+
+
+    <select id="item">
+      <option value=""> Choose Item </option>
+      <option value="samsung">Samsung Galaxy</option>
+      <option value="iphone">iPhone 14</option>
+      <option value="oneplus">OnePlus Nord</option>
+    </select>
+    <br><br>
+
+    <button>Compare</button>
+  </div>
+</body>
+
+</html>

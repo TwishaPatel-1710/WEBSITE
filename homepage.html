@@ -1,0 +1,86 @@
+<!DOCTYPE.html>
+
+  <head>
+    <title>Home page</title>
+
+
+  </head>
+  <style>
+    header {
+      background-color: aqua;
+      font-family: 'Times New Roman', Times, serif;
+
+    }
+
+    h1 {
+      text-shadow: 2px 2px rgb(0, 187, 255);
+      font-family: "Times New Roman", Times, serif;
+    }
+
+    h3 {
+
+      font-family: "Times New Roman", Times, serif;
+    }
+
+    body {
+      background-image: url(back.png);
+    }
+
+    h3 {
+      text-shadow: 2px 2px 5px rgb(18, 162, 210);
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+  </style>
+
+
+  <body>
+    //header
+    <header>
+      <div style="text-align: left;">
+        <img src="logo.png" alt="Logo" width="100">
+      </div>
+
+      <nav>
+        <div style="text-align:right;font-size:20px">
+          <a href="login.html">Login</a>
+          &nbsp;&nbsp;
+          <a href="List.html">View List</a>
+          &nbsp;&nbsp;
+          <a href="cart.html">Cart</a>
+          &nbsp;&nbsp;
+          <a href="review.html">Review</a>
+          &nbsp;&nbsp;
+          <a href="contactus.html">Contact Us</a>
+        </div>
+
+      </nav>
+    </header>
+
+    <h1 style="text-align:center;font-size: 80px;">Welcome</h1>
+
+
+    <img src="logo.png" alt="Logo" width="350" style="display: block; margin: 0 auto;">
+    <div style="text-align:center;">
+      <h3>"Power up your life with the latest and greatest in electronics."</h3>
+    </div>
+
+    <p id="greeting" style="text-align:center; font-size: 24px; color: darkblue;"></p>
+
+    <script>
+
+      let greeting = document.getElementById("greeting");
+      let hour = new Date().getHours();
+      if (hour < 12) greeting.textContent = "Good Morning!";
+      else if (hour < 18) greeting.textContent = "Good Afternoon!";
+      else greeting.textContent = "Good Evening!"; 
+
+
+    </script>
+
+  </body> 

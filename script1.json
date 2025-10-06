@@ -1,0 +1,32 @@
+  <script>
+    // Embedded JSON Data
+    const categories = [
+    { name: "Laptop", image: "laptop.jpg", link: "laptop.html"
+    },
+    { name: "Headphones", image: "images2.jpeg", link: "headphone.html"
+    },
+    { name: "Tablets", image: "images1.jpeg", link: "tablet.html"
+    },
+    { name: "Smart Watches", image: "images.jpeg", link: "watch.html"
+    },
+    { name: "Cameras", image: "camera.png", link: "camera.html"
+    },
+    { name: "Accessories", image: "accessories.png", link: "accessories.html"
+    }
+  ];
+
+    // Render categories dynamically
+    const grid = document.getElementById("category-grid");
+    grid.innerHTML = "";
+
+    categories.forEach(item => {
+      const div = document.createElement("div");
+      div.classList.add("category-item");
+      div.innerHTML = `
+        <img src="${item.image}" alt="${item.name}">
+        <a href="${item.link}">${item.name
+    }</a>
+      `;
+      grid.appendChild(div);
+  });
+  </script>

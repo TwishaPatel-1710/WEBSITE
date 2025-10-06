@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Cameras</title>
+  <style>
+    header {
+      background-color: aqua;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    h2 {
+      text-align: center;
+      margin: 20px 0;
+      color: #333;
+    }
+
+    .product-grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .product-card {
+      background: white;
+      width: 200px;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 5px #ccc;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 140px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+
+    .buttons button {
+      padding: 8px 12px;
+      margin: 5px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .buy {
+      background-color: red;
+      color: white;
+    }
+
+    .cart {
+      background-color: green;
+      color: white;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url(back.png);
+      font-family: 'Times New Roman', Times, serif;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+
+    <div style="text-align: left;">
+      <img src="logo.png" alt="Logo" width="100">
+    </div>
+    <nav>
+      <div style="text-align:right;font-size:20px">
+        <a href="homepage.html">Home</a>
+        &nbsp;&nbsp;
+        <a href="Login.html">Login</a>
+        &nbsp;&nbsp;
+        <a href="List.html">View List</a>
+        &nbsp;&nbsp;
+        <a href="cart.html">Cart</a>
+        &nbsp;&nbsp;
+        <a href="review.html">Review</a>
+        &nbsp;&nbsp;
+        <a href="contactus.html">Contact Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <h2>Cameras</h2>
+
+  <div class="product-grid">
+    <div class="product-card">
+      <img src="camera1.jpeg" alt="Canon DSLR">
+      <h3>Canon DSLR</h3>
+      <p>₹35,000</p>
+      <div class="buttons">
+        <button class="buy">Buy Now</button>
+        <button class="cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="camera2.png" alt="Sony Mirrorless">
+      <h3>Sony Mirrorless</h3>
+      <p>₹55,000</p>
+      <div class="buttons">
+        <button class="buy">Buy Now</button>
+        <button class="cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="camera3.jpeg" alt="GoPro Hero">
+      <h3>GoPro Hero 9</h3>
+      <p>₹28,000</p>
+      <div class="buttons">
+        <button class="buy">Buy Now</button>
+        <button class="cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="camera4.jpeg" alt="Polaroid">
+      <h3>Polaroid Snap</h3>
+      <p>₹6,500</p>
+      <div class="buttons">
+        <button class="buy">Buy Now</button>
+        <button class="cart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

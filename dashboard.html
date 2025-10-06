@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Shop Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            margin-top: 40px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 10px;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 120px;
+            object-fit: contain;
+            border-radius: 5px;
+        }
+
+        .orders {
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Shop Dashboard</h1>
+
+    <div id="categories"></div>
+
+    <h2>Orders</h2>
+    <div class="orders" id="orders-list"></div>
+
+    <script>
+        // Your JSON data
+        const data = {
+            "products": [
+                { "id": "L001", "name": "Dell Inspiron 15", "category": "Laptop", "page": "laptop1.html", "image": "laptop1.jpg" },
+                { "id": "L002", "name": "HP Pavilion", "category": "Laptop", "page": "laptop2.html", "image": "laptop2.jpg" },
+                { "id": "L003", "name": "Asus VivoBook", "category": "Laptop", "page": "laptop3.html", "image": "laptop3.jpg" },
+                { "id": "L004", "name": "Lenovo IdeaPad", "category": "Laptop", "page": "laptop4.html", "image": "laptop4.jpg" },
+                { "id": "H001", "name": "Sony WH-1000XM4", "category": "Headphones", "page": "headphone1.html", "image": "headphone1.jpg" },
+                { "id": "H002", "name": "JBL Tune 750BTNC", "category": "Headphones", "page": "headphone2.html", "image": "headphone2.jpg" },
+                { "id": "H003", "name": "Bose QuietComfort 35 II", "category": "Headphones", "page": "headphone3.html", "image": "headphone3.jpg" },
+                { "id": "H004", "name": "Beats Studio3", "category": "Headphones", "page": "headphone4.html", "image": "headphone4.jpg" },
+                { "id": "T001", "name": "Samsung Galaxy Tab S7", "category": "Tablet", "page": "tablet1.html", "image": "tablet1.jpg" },
+                { "id": "T002", "name": "Apple iPad Pro", "category": "Tablet", "page": "tablet2.html", "image": "tablet2.jpg" },
+                { "id": "T003", "name": "Lenovo Tab P11", "category": "Tablet", "page": "tablet3.html", "image": "tablet3.jpg" },
+                { "id": "T004", "name": "Huawei MatePad Pro", "category": "Tablet", "page": "tablet4.html", "image": "tablet4.jpg" },
+                { "id": "W001", "name": "Apple Watch Series 7", "category": "Smart Watch", "page": "watch1.html", "image": "watch1.jpg" },
+                { "id": "W002", "name": "Samsung Galaxy Watch 4", "category": "Smart Watch", "page": "watch2.html", "image": "watch2.jpg" },
+                { "id": "W003", "name": "Fitbit Versa 3", "category": "Smart Watch", "page": "watch3.html", "image": "watch3.jpg" },
+                { "id": "W004", "name": "Garmin Venu 2", "category": "Smart Watch", "page": "watch4.html", "image": "watch4.jpg" }
+            ],
+            "orders": [
+                { "title": "Order #101", "date": "2025-08-12" },
+                { "title": "Order #102", "date": "2025-08-13" },
+                { "title": "Order #103", "date": "2025-08-14" }
+            ]
+        };
+
+        // Group products by category
+        const grouped = {};
+        data.products.forEach(p => {
+            if (!grouped[p.category]) grouped[p.category] = [];
+            grouped[p.category].push(p);
+        });
+
+        // Render categories and products
+        const categoriesDiv = document.getElementById("categories");
+        for (const category in grouped) {
+            const section = document.createElement("div");
+            section.innerHTML = `<h2>${category}</h2>`;
+
+            const prodDiv = document.createElement("div");
+            prodDiv.className = "products";
+
+            grouped[category].forEach(prod => {
+                const card = document.createElement("div");
+                card.className = "card";
+                card.innerHTML = `
+      <img src="${prod.image}" alt="${prod.name}">
+      <h3>${prod.name}</h3>
+      <a href="${prod.page}">View</a>
+    `;
+                prodDiv.appendChild(card);
+            });
+
+            section.appendChild(prodDiv);
+            categoriesDiv.appendChild(section);
+        }
+
+        // Render orders
+        const ordersList = document.getElementById("orders-list");
+        data.orders.forEach(o => {
+            const p = document.createElement("p");
+            p.textContent = `${o.title} - ${o.date}`;
+            ordersList.appendChild(p);
+        });
+    </script>
+
+</body>
+
+</html>
